@@ -1,7 +1,6 @@
 pandas cheat sheet - https://www.webpages.uidaho.edu/~stevel/504/Pandas%20DataFrame%20Notes.pdf
 
-ADABOOST References - 
-https://cseweb.ucsd.edu/~yfreund/papers/IntroToBoosting.pdf
+ADABOOST References - https://cseweb.ucsd.edu/~yfreund/papers/IntroToBoosting.pdf
 
 https://people.cs.pitt.edu/~milos/courses/cs2750/Readings/boosting.pdf
 
