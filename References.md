@@ -12,5 +12,17 @@ CLSUTERING -
 
 vizualize clustering - https://www.naftaliharris.com/blog/visualizing-k-means-clustering/
 
+Using Hierarchical Clustering of Secreted Protein Families to Classify and Rank Candidate Effectors of Rust Fungi
+https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0029847
+
+Association between composition of the human gastrointestinal microbiome and development of fatty liver with choline deficiency.
+https://www.ncbi.nlm.nih.gov/pubmed/21129376
+
+Traffic Classification Using Clustering Algorithms - 
+https://pages.cpsc.ucalgary.ca/~mahanti/papers/clustering.pdf
+
+Anomaly detection in temperature data using DBSCAN algorithm - 
+https://ieeexplore.ieee.org/abstract/document/5946052
+
 
 
